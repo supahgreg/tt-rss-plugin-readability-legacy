@@ -77,7 +77,7 @@ class Af_Readability_Legacy extends Plugin {
 
 			print_hidden("op", "pluginhandler");
 			print_hidden("method", "save");
-			print_hidden("plugin", "af_readability");
+			print_hidden("plugin", "af_readability_legacy");
 
 			$enable_share_anything = $this->host->get($this, "enable_share_anything");
 
