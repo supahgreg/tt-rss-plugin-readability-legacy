@@ -5,4 +5,4 @@ you can't upgrade to PHP 7.0 (you really should though).
 
 ## Installation
 
-Git clone to ``plugins.local/hl_legacy``
+Git clone to ``plugins.local/af_readability_legacy``
